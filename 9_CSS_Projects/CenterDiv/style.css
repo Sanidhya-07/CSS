@@ -1,0 +1,28 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background-color: #343434;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.box {
+  height: 50vh;
+  width: 50vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #707b7c;
+  border-radius: 15px;
+}
+
+.box p {
+  font-weight: bolder;
+  color: #ffffff;
+}
