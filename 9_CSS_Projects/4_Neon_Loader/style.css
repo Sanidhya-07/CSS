@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  display: grid;
+  place-items: center;
+  background-color: #181717;
+}
+
+.loader{
+    width:20rem;
+    aspect-ratio: 1;
+    background-color: rgb(0, 212, 255);
+    border-radius: 50%;
+    position: relative;
+    animation: rotatCircle 1s ease-out  infinite reverse;
+}
+
+.loader::before{
+    content: "";
+    position: absolute;
+    width: 17rem;
+    aspect-ratio: 1;
+    background:  #181717;
+    border-radius: 50%;
+}
+.loader::after{
+    content: "";
+    position: absolute;
+    left: 8rem;
+    top: -2.5rem;
+    width: 5rem;
+    aspect-ratio: 1;
+    background: rgb(0, 212, 255);
+    border-radius: 50%;
+    box-shadow: 0 0 20px 8px rgb(0, 212, 255);
+    border: none;
+}
+
+
+@keyframes rotatCircle {
+  
+    100%{
+        rotate: 360deg;
+    }
+
+};
